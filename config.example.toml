@@ -1,0 +1,12 @@
+# Paths are relative to this configuration file, never to the shell cwd.
+data_dir = "../scribamentis-data"
+model_dir = "../scribamentis-data/models"
+device = "cpu"
+threads = 4
+worker_timeout_sec = 1800
+# Read-only inputs outside data_dir must be explicitly allowed here.
+input_roots = ["./documents", "../scribamentis-data"]
+
+[workers]
+trocr = ".venv-trocr/Scripts/python.exe"
+kraken = ".venv-kraken/Scripts/python.exe"

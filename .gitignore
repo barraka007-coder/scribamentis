@@ -1,0 +1,22 @@
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+config.local.toml
+.codex/config.toml
+*.log
+# Local backup instructions and temporary publication artifacts.
+SKILL.md.before-*
+*.scribamentis-tmp
+*.before-scribamentis
+.env
+.env.*
+*.pem
+*.key
+dist/
+build/
+
+.venv*/
+docs/evidence/hardware.json
+
