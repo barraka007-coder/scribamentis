@@ -16,10 +16,10 @@ cd scribamentis
 .\install.bat
 ```
 
-Váhy nejsou součástí balíčku. Stáhni jen model, který chceš používat, z jeho připnutého zdroje: `download-models.bat trocr-kurrent-early`. Přehled ID, revizí a deklarovaných licencí je v [manifestu modelů](../MODEL_DISTRIBUTION.cs.md). Odvozené váhy E_own a G_own nejsou zahrnuty.
+Modelové váhy se distribuují samostatně od zdrojového repozitáře. Doporučený model je E_own, G_own je alternativa a původní Kurrent Early zůstává dostupný jako reference. Přehled ID, kontrolních součtů a atribuce je v [manifestu modelů](../MODEL_DISTRIBUTION.cs.md).
 
 ```powershell
-.\download-models.bat trocr-kurrent-early
+.\download-models.bat m14-kurrent-early-e-own
 .\check.bat
 .\scribamentis.bat status
 .\scribamentis.bat list-models
@@ -57,7 +57,7 @@ Codex není podmínkou lokálního rozpoznávání. Při použití cloudového a
 
 ## 6. Rozsah balíčku
 
-Tento veřejný zdrojový export obsahuje pouze inferenci. Neobsahuje soukromá trénovací data ani odvozené váhy E_own/G_own. Výsledky M1.4 popisují dřívější interní experimenty a neznamenají, že jsou tyto dotrénované váhy ke stažení.
+Zdrojový export neobsahuje soukromé trénovací obrazy ani přepisy. E_own a G_own jsou dostupné jako samostatné release balíčky s model cards a kontrolními součty. Výsledky a jejich omezení popisují samostatné karty [E_own](../MODEL_CARD_E_own.md) a [G_own](../MODEL_CARD_G_own.md).
 
 ## 7. Nejčastější problémy
 

@@ -18,16 +18,16 @@ cd scribamentis
 .\install.bat
 ```
 
-No model weights are bundled. Download only a model you intend to use from its pinned upstream source: `download-models.bat trocr-kurrent-early`. See the [model distribution manifest](../MODEL_DISTRIBUTION.md) for all IDs, revisions and license declarations. Derived E_own and G_own weights from internal experiments are not included.
+Model weights are distributed separately from the source repository. E_own is the recommended model, G_own is an alternative, and the original upstream Kurrent Early remains available as a reference. See the [model distribution manifest](../MODEL_DISTRIBUTION.md) for IDs, checksums and attribution.
 
 ```powershell
-.\download-models.bat trocr-kurrent-early
+.\download-models.bat m14-kurrent-early-e-own
 .\check.bat
 .\scribamentis.bat status
 .\scribamentis.bat list-models
 ```
 
-Select a model identifier shown by `list-models`. A functioning original model is not a substitute for missing fine-tuned weights.
+For G_own, run `download-models.bat m14-kurrent-early-g-own`; for the original upstream model, run `download-models.bat trocr-kurrent-early`. Downloads resume and verify SHA-256. With no model ID, the downloader installs only recommended E_own. Select a model identifier shown by `list-models`.
 
 ## Configure local data
 
@@ -61,7 +61,7 @@ Local inference does not require Codex. If using a hosted assistant, only submit
 
 ## Included scope
 
-This public source export covers inference only. It does not include private training data or the derived E_own/G_own weights. M1.4 results describe prior internal experiments and do not imply that these adapted weights are downloadable.
+The source export contains no private training images or transcriptions. E_own and G_own are available as separate release assets with model cards and checksums. M1.4 results and their limitations are documented in the [E_own](../MODEL_CARD_E_own.md) and [G_own](../MODEL_CARD_G_own.md) cards.
 
 ## Troubleshooting
 

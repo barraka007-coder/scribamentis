@@ -1,18 +1,21 @@
-# Model availability and distribution — v1.1 export
+# Model availability and distribution — v1.1.1
 
-No model weights are bundled in this source export. The `download-models.bat MODEL_ID` command retrieves each original model from its pinned upstream revision and records/verifies the upstream file checksums. Downloaded weights stay in the separately configured model data directory.
+Model weights are separate GitHub Release assets; they are not committed to the source repository. Each ZIP contains full `model.safetensors` weights, Transformers configuration, generation settings, image processor, tokenizer files, model card, MIT notice and a per-file SHA-256 list. The G_own package also contains HAD v2 attribution. The downloader checks the archive SHA-256, safely extracts it, then verifies model weight size and SHA-256. With no ID, `download-models.bat` installs only recommended E_own to reduce disk and network use.
 
-| Scribamentis ID | Upstream source / pinned revision | Registry size | Declared upstream license | Clean-export verification |
-|---|---|---:|---|---|
-| `trocr-czech-base` | [RPalk/trocr_fine_tuned_htr_base](https://huggingface.co/RPalk/trocr_fine_tuned_htr_base) / `1bf83a8414afc1f05ad8c093c13b1bb4b404055b` | 1,335,747,032 bytes | Apache-2.0 | Not downloaded in this audit |
-| `trocr-czech-large` | [RPalk/trocr_fine_tuned_htr_large](https://huggingface.co/RPalk/trocr_fine_tuned_htr_large) / `8e7927cb5282faf5ae694efa53f4935aa3cf4438` | 2,232,985,336 bytes | Apache-2.0 | Not downloaded in this audit |
-| `trocr-kurrent-19` | [dh-unibe/trocr-kurrent](https://huggingface.co/dh-unibe/trocr-kurrent) / `2882072ac68f7aa09353a71092ebd5510f4b82cd` | 1,335,747,112 bytes | MIT | Not downloaded in this audit |
-| `trocr-kurrent-early` | [dh-unibe/trocr-kurrent-XVI-XVII](https://huggingface.co/dh-unibe/trocr-kurrent-XVI-XVII) / `c599751f3f93fc80542aa0f4082ecaff0dd952bf` | 1,335,747,112 bytes | MIT | Downloaded, manifest matched pinned revision, SHA-256 verified; CPU inference passed |
-| `kraken-bohemica` | [Zenodo 11673242](https://zenodo.org/records/11673242) / `10.5281/zenodo.11673242` | 16,225,101 bytes | CC BY 4.0 | Official Zenodo API returned model file and license; not downloaded in this audit |
-| `kraken-mccatmus` | [Zenodo 13788177](https://zenodo.org/records/13788177) / `10.5281/zenodo.13788177` | 16,173,802 bytes | CC BY 4.0 | Official Zenodo API returned model file and license; not downloaded in this audit |
+| Scribamentis ID | Package / upstream source | Size | Weight SHA-256 | Archive SHA-256 | Notice |
+|---|---|---:|---|---|---|
+| `m14-kurrent-early-e-own` | [v1.1.1 model package](https://github.com/barraka007-coder/scribamentis/releases/download/v1.1.1/scribamentis-m14-kurrent-early-e-own-v1.1.1.zip) | 1,337,313,162 bytes | `041bb186939ca4fbaeb5dbd7bbe48d30068d682b6dea37db63496d323fda82c2` | Archive SHA-256 `de272df253d8bb6d84e848abd65bd530baa85aa052a4d35eb03dbcc738d28651` | Recommended; retains upstream TrOCR MIT notice |
+| `m14-kurrent-early-g-own` | [v1.1.1 model package](https://github.com/barraka007-coder/scribamentis/releases/download/v1.1.1/scribamentis-m14-kurrent-early-g-own-v1.1.1.zip) | 1,337,314,287 bytes | `acf999ea4313fbdd9b61eb4d5dad485217cb6c36a573c94e454e159a3cc58120` | Archive SHA-256 `98aed0192b0fe973d52b332649d98b786ed5bfade1b477a980b93fab4f2efd9c` | Alternative; includes TrOCR MIT notice and HAD v2 CC BY 4.0 attribution |
+| `trocr-kurrent-early` | [dh-unibe/trocr-kurrent-XVI-XVII](https://huggingface.co/dh-unibe/trocr-kurrent-XVI-XVII) at `c599751f3f93fc80542aa0f4082ecaff0dd952bf` | 1,335,747,112 bytes | — | Upstream download is checked against its pinned Hub metadata | Original pretrained reference; MIT declaration |
 
-For the clean-export Kurrent Early smoke test, the local weight file was 1,335,747,112 bytes with SHA-256 `DFB88D0A11FECC1FB92152A9D435E16C787BB6190C4995F277E4DFEB2976D065`. This hash identifies the locally downloaded upstream file and is not included as a public bundled asset.
+## Install
 
-The license of a pretrained model does not resolve rights to any project-adapted model or the training material used to create it. The internal derived weights `m14-kurrent-early-e-own` and `G_own` are not part of this public export. Their training images and annotations are private; no redistribution permission has been documented.
+```powershell
+.\download-models.bat m14-kurrent-early-e-own
+# Optional alternative:
+.\download-models.bat m14-kurrent-early-g-own
+# Original upstream reference:
+.\download-models.bat trocr-kurrent-early
+```
 
-This manifest covers the six upstream entries in the current `scriba/models.py`. It does not claim that all six engines were downloaded and inference-tested in the clean export. Only `trocr-kurrent-early` received an actual download-integrity and inference smoke test in this audit.
+E_own was selected using the 19-sample validation set and was evaluated on the existing 56-sample test set. G_own reached the same validation CER (16.58%) but did not receive the same final test evaluation. Read [E_own's model card](MODEL_CARD_E_own.md) and [G_own's model card](MODEL_CARD_G_own.md) for measured results and limitations. These weights do not include private images, transcriptions, genealogical notes or experiment manifests.

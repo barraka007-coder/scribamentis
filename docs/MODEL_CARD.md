@@ -1,4 +1,4 @@
-# Model card — M1.4 / Scribamentis v1.1
+# Model card — M1.4 / Scribamentis v1.1.1
 
 ## Model and intended use
 
@@ -43,4 +43,4 @@ The test references are category B working transcriptions, mostly derived from p
 
 ## Reproducibility and distribution
 
-The exact M1.4 run report, source images and weight files are internal and are not included in this public export. This card provides only aggregate results and methodological limits. The upstream base model is identified above; adapted project weights are excluded until provenance and redistribution permissions are established.
+The source images, private transcriptions and internal run manifests remain private. Adapted weights are distributed separately in Release v1.1.1. See the [E_own model card](../MODEL_CARD_E_own.md) and [G_own model card](../MODEL_CARD_G_own.md) for their data provenance, aggregate results and limitations.

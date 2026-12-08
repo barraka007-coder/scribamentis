@@ -5,6 +5,7 @@ import shutil
 import sys
 import time
 import urllib.request
+import zipfile
 from .models import MODELS,DEFAULT_MODELS
 
 def digest(path, algorithm='sha256'):
@@ -50,10 +51,61 @@ def fetch(url, target, size, checksum=None, algorithm='sha256'):
         raise RuntimeError(f'Integrita staženého souboru nesouhlasí: {part}')
     part.replace(target)
 
+def install_release_model(config, model_id, spec):
+    folder=config.model_dir/model_id
+    if folder.exists():
+        # Never replace a partial or modified installation without preserving it.
+        from .models import available
+        if available(config,model_id):
+            print(f'cache: {model_id}',file=sys.stderr,flush=True)
+            return
+        raise RuntimeError(f'Existující instalaci {model_id} ponechávám beze změny; přesuň ji stranou a spusť stažení znovu: {folder}')
+    download_dir=config.model_dir/'.downloads'
+    archive=download_dir/spec['release_asset']
+    print(f'{model_id}: {spec["asset_bytes"]/1e9:.3f} GB; volno {shutil.disk_usage(config.model_dir).free/1e9:.1f} GB',file=sys.stderr,flush=True)
+    required=spec['asset_bytes']+spec['weight_bytes']+512*1024**2
+    if shutil.disk_usage(config.model_dir).free < required:
+        raise RuntimeError(f'Nedostatek místa pro stažení i rozbalení {model_id}; potřeba je přibližně {required/1e9:.2f} GB volného místa.')
+    fetch(spec['release_url'],archive,spec['asset_bytes'],spec['asset_sha256'])
+    temp=config.model_dir/f'.{model_id}.installing'
+    if temp.exists():
+        raise RuntimeError(f'Ponechávám existující instalační složku beze změny: {temp}')
+    temp.mkdir(parents=True)
+    try:
+        with zipfile.ZipFile(archive) as zf:
+            members=zf.infolist()
+            for member in members:
+                path=Path(member.filename)
+                if path.is_absolute() or '..' in path.parts or len(path.parts)!=1:
+                    raise RuntimeError(f'Nepovolená cesta v balíčku modelu: {member.filename}')
+            zf.extractall(temp)
+        weight=temp/'model.safetensors'
+        if not weight.is_file() or weight.stat().st_size!=spec['weight_bytes'] or digest(weight)!=spec['weight_sha256']:
+            raise RuntimeError('SHA-256 nebo velikost vah v balíčku nesouhlasí s registrem.')
+        required=('config.json','generation_config.json','preprocessor_config.json','tokenizer_config.json','special_tokens_map.json','vocab.json','merges.txt')
+        missing=[name for name in required if not (temp/name).is_file()]
+        if missing:
+            raise RuntimeError('V balíčku chybí soubory: '+', '.join(missing))
+        receipt={'model_id':model_id,'identity':spec,'downloaded_at':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),
+                 'asset_sha256':spec['asset_sha256'],'weight_sha256':spec['weight_sha256']}
+        (temp/'download-manifest.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2),encoding='utf-8')
+        temp.replace(folder)
+    except BaseException:
+        shutil.rmtree(temp,ignore_errors=True)
+        raise
+    archive.unlink(missing_ok=True)
+    print(f'installed: {model_id}',file=sys.stderr,flush=True)
+
 def download_models(config, model_ids=None):
     config.prepare()
     for model_id in model_ids or DEFAULT_MODELS:
-        spec=MODELS[model_id]; folder=config.model_dir/model_id
+        if model_id not in MODELS:
+            raise ValueError(f'Neznámý model: {model_id}')
+        spec=MODELS[model_id]
+        if spec.get('release_asset'):
+            install_release_model(config,model_id,spec)
+            continue
+        folder=config.model_dir/model_id
         folder.mkdir(parents=True,exist_ok=True)
         if spec['engine']=='trocr':
             endpoint=f"https://huggingface.co/api/models/{spec['repo']}/revision/{spec['revision']}?blobs=true"

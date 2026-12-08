@@ -1,0 +1,4 @@
+de272df253d8bb6d84e848abd65bd530baa85aa052a4d35eb03dbcc738d28651  scribamentis-m14-kurrent-early-e-own-v1.1.1.zip
+041bb186939ca4fbaeb5dbd7bbe48d30068d682b6dea37db63496d323fda82c2  scribamentis-m14-kurrent-early-e-own-v1.1.1/model.safetensors
+98aed0192b0fe973d52b332649d98b786ed5bfade1b477a980b93fab4f2efd9c  scribamentis-m14-kurrent-early-g-own-v1.1.1.zip
+acf999ea4313fbdd9b61eb4d5dad485217cb6c36a573c94e454e159a3cc58120  scribamentis-m14-kurrent-early-g-own-v1.1.1/model.safetensors

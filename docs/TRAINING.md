@@ -9,7 +9,7 @@ The public export includes a minimal local fine-tuner derived from the verified 
 - Inputs are prepared line images with literal transcriptions. The script does not segment pages or validate annotation truth.
 - It accepts only explicitly eligible category A/B samples. Split by document/page, and never use test data to select a checkpoint.
 - Metrics and checkpoint/resume files are written under `data_dir/m1/`, outside the source repository. The original model remains unchanged.
-- M1.4 experiment scripts/configurations, datasets and derived weights are not included in this public export.
+- M1.4 private experiment scripts/configurations and datasets are not included in this source export. E_own and G_own weights are distributed separately as release assets.
 
 ## Prepare
 

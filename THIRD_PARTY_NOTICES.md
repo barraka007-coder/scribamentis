@@ -117,21 +117,23 @@ The entries below record package license expressions from exact-release PyPI met
 | `uvicorn` | `0.55.0` | `BSD-3-Clause` | core.lock | [PyPI release](https://pypi.org/pypi/uvicorn/0.55.0/json) |
 | `yarl` | `1.25.1` | `Apache-2.0` | kraken.lock | [PyPI release](https://pypi.org/pypi/yarl/1.25.1/json) |
 
-## Optional pretrained recognition models
+## Recognition models and data sources
 
-No model weights are bundled. These six models are downloaded separately from pinned upstream sources by the runtime. A model's license does not establish rights to private source annotations or derived SCRIBAMENTIS weights.
+Six upstream models remain available through the runtime downloader from their pinned sources. Scribamentis v1.1.1 also distributes E_own and G_own as separate model packages in GitHub Release assets; packages are not committed to this source repository.
 
-| Model | Declared upstream license | Distribution status |
+| Model or source | Declared notice/license | Distribution note |
 |---|---|---|
-| [`RPalk/trocr_fine_tuned_htr_base`](https://huggingface.co/RPalk/trocr_fine_tuned_htr_base) | Apache-2.0 | Upstream download only; not bundled |
-| [`RPalk/trocr_fine_tuned_htr_large`](https://huggingface.co/RPalk/trocr_fine_tuned_htr_large) | Apache-2.0 | Upstream download only; not bundled |
-| [`dh-unibe/trocr-kurrent`](https://huggingface.co/dh-unibe/trocr-kurrent) | MIT | Upstream download only; not bundled |
-| [`dh-unibe/trocr-kurrent-XVI-XVII`](https://huggingface.co/dh-unibe/trocr-kurrent-XVI-XVII) | MIT | Upstream download only; not bundled |
-| [Kraken Bohemica (Zenodo 11673242)](https://zenodo.org/records/11673242) | CC BY 4.0 | Upstream download only; not bundled |
-| [McCATMuS Kraken model (Zenodo 13788177)](https://zenodo.org/records/13788177) | CC BY 4.0 | Upstream download only; not bundled |
+| [`RPalk/trocr_fine_tuned_htr_base`](https://huggingface.co/RPalk/trocr_fine_tuned_htr_base) | Apache-2.0 (model card) | Upstream download |
+| [`RPalk/trocr_fine_tuned_htr_large`](https://huggingface.co/RPalk/trocr_fine_tuned_htr_large) | Apache-2.0 (model card) | Upstream download |
+| [`dh-unibe/trocr-kurrent`](https://huggingface.co/dh-unibe/trocr-kurrent) | MIT | Upstream download |
+| [`dh-unibe/trocr-kurrent-XVI-XVII`](https://huggingface.co/dh-unibe/trocr-kurrent-XVI-XVII) | MIT | Base checkpoint for E_own and G_own; original remains downloadable |
+| `m14-kurrent-early-e-own` | Includes upstream TrOCR MIT notice in package | Distributed as a v1.1.1 release asset; no training data is included |
+| `m14-kurrent-early-g-own` | Includes upstream TrOCR MIT notice and HAD v2 attribution | Distributed as a v1.1.1 release asset; no training data is included |
+| [HAD v2](https://zenodo.org/records/15737665) | CC BY 4.0; Jan Kohút | 155-line subset used in G_own. Attribution and license link are included in its package and model card. |
+| [Kraken Bohemica (Zenodo 11673242)](https://zenodo.org/records/11673242) | CC BY 4.0 | Upstream download |
+| [McCATMuS Kraken model (Zenodo 13788177)](https://zenodo.org/records/13788177) | CC BY 4.0 | Upstream download |
 
-The derived models `m14-kurrent-early-e-own` and `G_own` remain in the private data store. They and their private training images/annotations are excluded until redistribution rights are documented.
-
+Private genealogical images, transcriptions, notes and experiment manifests are not distributed. Model source and result descriptions are in `MODEL_CARD_E_own.md`, `MODEL_CARD_G_own.md` and `MODEL_DISTRIBUTION.md`.
 ## Image asset
 
 The `assets/scribamentis-logo.png` image was supplied by the project maintainer for this release. It is included to identify the project; the MIT source-code grant does not grant separate rights to reuse the logo.
