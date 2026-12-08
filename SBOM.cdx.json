@@ -1,0 +1,3393 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:73637269-6261-4d31-8000-000000000110",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-08T12:29:42.047503+00:00",
+    "tools": [
+      {
+        "vendor": "Scribamentis",
+        "name": "release-audit-generator",
+        "version": "1.1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "Scribamentis",
+      "version": "1.1.0"
+    },
+    "properties": [
+      {
+        "name": "scribamentis:profiles",
+        "value": "core, trocr, kraken"
+      },
+      {
+        "name": "scribamentis:source",
+        "value": "requirements-*.lock.txt; PyPI metadata for exact normalized release where available"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "purl": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/aiohappyeyeballs/2.7.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "PSF-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "purl": "pkg:pypi/aiohttp@3.14.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 AND MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/aiohttp/3.14.5/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0 AND MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/aiosignal@1.4.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/aiosignal/1.4.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/annotated-types/0.8.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/anyio/4.16.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "atpublic",
+      "version": "9.0.0",
+      "purl": "pkg:pypi/atpublic@9.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/atpublic/9.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/attrs/26.1.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cattrs",
+      "version": "26.2.1",
+      "purl": "pkg:pypi/cattrs@26.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/cattrs/26.2.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/certifi/2026.11.20/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MPL-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT-0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/cffi/2.1.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT-0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/charset-normalizer/3.5.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.2.1",
+      "purl": "pkg:pypi/click@8.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/click/8.2.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/click/8.5.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/cloudpickle@3.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/cloudpickle/3.1.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/colorama/0.4.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "coremltools",
+      "version": "8.3.0",
+      "purl": "pkg:pypi/coremltools@8.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/coremltools/8.3.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cryptography",
+      "version": "51.0.0",
+      "purl": "pkg:pypi/cryptography@51.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/cryptography/51.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.2.4",
+      "purl": "pkg:pypi/filelock@4.2.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/filelock/4.2.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.3.2",
+      "purl": "pkg:pypi/filelock@4.3.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/filelock/4.3.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "flufl.lock",
+      "version": "10.0.0",
+      "purl": "pkg:pypi/flufl.lock@10.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/flufl.lock/10.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/frozenlist@1.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/frozenlist/1.8.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fsspec",
+      "version": "2025.12.0",
+      "purl": "pkg:pypi/fsspec@2025.12.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/fsspec/2025.12.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "purl": "pkg:pypi/fsspec@2026.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/fsspec/2026.9.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/h11/0.16.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "htrmopo",
+      "version": "0.6",
+      "purl": "pkg:pypi/htrmopo@0.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/htrmopo/0.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/httpcore/1.0.9/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpx",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/httpx/0.29.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpx-sse",
+      "version": "0.4.3",
+      "purl": "pkg:pypi/httpx-sse@0.4.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/httpx-sse/0.4.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "huggingface_hub",
+      "version": "0.36.2",
+      "purl": "pkg:pypi/huggingface-hub@0.36.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/huggingface-hub/0.36.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.20",
+      "purl": "pkg:pypi/idna@3.20",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/idna/3.20/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ImageIO",
+      "version": "2.38.2",
+      "purl": "pkg:pypi/imageio@2.38.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/imageio/2.38.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/iniconfig/2.3.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "iso639-lang",
+      "version": "2.6.3",
+      "purl": "pkg:pypi/iso639-lang@2.6.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/iso639-lang/2.6.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/jinja2/3.1.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "joblib",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/joblib@1.6.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/joblib/1.6.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/jsonschema/4.26.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "kraken",
+      "version": "6.0.2",
+      "purl": "pkg:pypi/kraken@6.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/kraken/6.0.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lazy-loader",
+      "version": "0.6",
+      "purl": "pkg:pypi/lazy-loader@0.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/lazy-loader/0.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lightning",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/lightning@2.4.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/lightning/2.4.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lightning-utilities",
+      "version": "0.15.3",
+      "purl": "pkg:pypi/lightning-utilities@0.15.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/lightning-utilities/0.15.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lxml",
+      "version": "6.2.1",
+      "purl": "pkg:pypi/lxml@6.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/lxml/6.2.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Markdown",
+      "version": "3.11.4",
+      "purl": "pkg:pypi/markdown@3.11.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/markdown/3.11.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/markdown-it-py/4.3.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "purl": "pkg:pypi/markupsafe@3.0.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/markupsafe/3.0.3/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcp",
+      "version": "1.30.0",
+      "purl": "pkg:pypi/mcp@1.30.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/mcp/1.30.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/mdurl/0.1.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/mpmath@1.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/mpmath/1.3.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "multidict",
+      "version": "7.2.1",
+      "purl": "pkg:pypi/multidict@7.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/multidict/7.2.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "networkx",
+      "version": "3.7",
+      "purl": "pkg:pypi/networkx@3.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/networkx/3.7/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.0.2",
+      "purl": "pkg:pypi/numpy@2.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/numpy/2.0.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.2.6",
+      "purl": "pkg:pypi/numpy@2.2.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/numpy/2.2.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/numpy/2.5.5/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "opencv-python-headless",
+      "version": "5.1.0.95",
+      "purl": "pkg:pypi/opencv-python-headless@5.1.0.95",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/opencv-python-headless/5.1.0.95/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "24.2",
+      "purl": "pkg:pypi/packaging@24.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/packaging/24.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/packaging/26.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT-CMU"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pillow/13.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT-CMU"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.14.9",
+      "purl": "pkg:pypi/platformdirs@4.14.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/platformdirs/4.14.9/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pluggy/1.7.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "propcache",
+      "version": "0.5.4",
+      "purl": "pkg:pypi/propcache@0.5.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/propcache/0.5.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "purl": "pkg:pypi/protobuf@7.36.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/protobuf/7.36.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/psutil/7.2.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyaml",
+      "version": "26.7.0",
+      "purl": "pkg:pypi/pyaml@26.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "WTFPL"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pyaml/26.7.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "WTFPL"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyarrow",
+      "version": "26.0.1",
+      "purl": "pkg:pypi/pyarrow@26.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pyarrow/26.0.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pycparser",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pycparser/3.12/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pydantic/2.14.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pydantic-core/2.50.5/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic-settings",
+      "version": "2.16.4",
+      "purl": "pkg:pypi/pydantic-settings@2.16.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pydantic-settings/2.16.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pygments/2.21.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "PyJWT",
+      "version": "2.15.1",
+      "purl": "pkg:pypi/pyjwt@2.15.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pyjwt/2.15.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pytest/9.2.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-bidi",
+      "version": "0.6.12",
+      "purl": "pkg:pypi/python-bidi@0.6.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/python-bidi/0.6.12/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/python-dateutil@4.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/python-dateutil/4.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/python-dotenv/1.2.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "purl": "pkg:pypi/python-multipart@0.0.34",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/python-multipart/0.0.34/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pytorch-lightning",
+      "version": "2.6.6",
+      "purl": "pkg:pypi/pytorch-lightning@2.6.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pytorch-lightning/2.6.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pywin32",
+      "version": "312",
+      "purl": "pkg:pypi/pywin32@312",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "PSF-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pywin32/312/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "PSF-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/pyyaml/6.0.4/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/referencing/0.37.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "regex",
+      "version": "2026.12.2",
+      "purl": "pkg:pypi/regex@2026.12.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 AND CNRI-Python"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/regex/2026.12.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0 AND CNRI-Python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/requests/2.34.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/rich/15.0.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/rpds-py/2026.9.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/safetensors@0.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/safetensors/0.8.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scikit-image",
+      "version": "0.24.0",
+      "purl": "pkg:pypi/scikit-image@0.24.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND BSD-2-Clause AND MIT AND LGPL-2.1-or-later AND CC0-1.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/scikit-image/0.24.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause AND BSD-2-Clause AND MIT AND LGPL-2.1-or-later AND CC0-1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scikit-learn",
+      "version": "1.5.2",
+      "purl": "pkg:pypi/scikit-learn@1.5.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/scikit-learn/1.5.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scipy",
+      "version": "1.13.1",
+      "purl": "pkg:pypi/scipy@1.13.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/scipy/1.13.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "setuptools",
+      "version": "78.1.0",
+      "purl": "pkg:pypi/setuptools@78.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/setuptools/78.1.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "shapely",
+      "version": "2.0.7",
+      "purl": "pkg:pypi/shapely@2.0.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/shapely/2.0.7/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Sickle",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/sickle@0.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/sickle/0.7.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sse-starlette",
+      "version": "3.7.1",
+      "purl": "pkg:pypi/sse-starlette@3.7.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/sse-starlette/3.7.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/starlette/1.10.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sympy",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/sympy@1.14.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/sympy/1.14.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "threadpoolctl",
+      "version": "3.5.0",
+      "purl": "pkg:pypi/threadpoolctl@3.5.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/threadpoolctl/3.5.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tifffile",
+      "version": "2026.4.11",
+      "purl": "pkg:pypi/tifffile@2026.4.11",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/tifffile/2026.4.11/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tokenizers",
+      "version": "0.22.2",
+      "purl": "pkg:pypi/tokenizers@0.22.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/tokenizers/0.22.2/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torch",
+      "version": "2.7.1+cpu",
+      "purl": "pkg:pypi/torch@2.7.1+cpu",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/torch/2.7.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torch",
+      "version": "2.9.1+cpu",
+      "purl": "pkg:pypi/torch@2.9.1+cpu",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/torch/2.9.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torchmetrics",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/torchmetrics@1.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/torchmetrics/1.9.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torchvision",
+      "version": "0.22.1+cpu",
+      "purl": "pkg:pypi/torchvision@0.22.1+cpu",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/torchvision/0.22.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "purl": "pkg:pypi/tqdm@4.70.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MPL-2.0 AND MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/tqdm/4.70.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MPL-2.0 AND MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "transformers",
+      "version": "4.57.6",
+      "purl": "pkg:pypi/transformers@4.57.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/transformers/4.57.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/typing-extensions/4.16.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "PSF-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/typing-inspection/0.4.5/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tzdata",
+      "version": "2026.6",
+      "purl": "pkg:pypi/tzdata@2026.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/tzdata/2026.6/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock,kraken.lock,trocr.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/urllib3/2.8.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.55.0",
+      "purl": "pkg:pypi/uvicorn@0.55.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "core.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/uvicorn/0.55.0/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "yarl",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/yarl@1.25.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "scribamentis:lock-profiles",
+          "value": "kraken.lock"
+        },
+        {
+          "name": "scribamentis:pypi-metadata",
+          "value": "https://pypi.org/pypi/yarl/1.25.1/json"
+        },
+        {
+          "name": "scribamentis:license-audit",
+          "value": "reviewed"
+        },
+        {
+          "name": "scribamentis:raw-license-metadata",
+          "value": "Apache-2.0"
+        }
+      ]
+    }
+  ]
+}

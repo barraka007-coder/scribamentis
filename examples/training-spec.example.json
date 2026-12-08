@@ -1,0 +1,22 @@
+{
+  "id": "my-kurrent-experiment-01",
+  "base_model_id": "trocr-kurrent-early",
+  "base_model": "../scribamentis-data/models/trocr-kurrent-early",
+  "dataset_version": "my-dataset-v1",
+  "train": "../scribamentis-data/datasets/my-dataset-v1/train.jsonl",
+  "validation": "../scribamentis-data/datasets/my-dataset-v1/validation.jsonl",
+  "epochs": 5,
+  "lr": 1e-05,
+  "seed": 17,
+  "device": "cpu",
+  "threads": 4,
+  "batch_size": 1,
+  "freeze": "encoder and all decoder layers except final decoder block",
+  "supervision": "literal transcriptions independently verified by the dataset owner",
+  "categories": [
+    "A",
+    "B"
+  ],
+  "gradient_accumulation": 1,
+  "max_rss_gib": 3.5
+}

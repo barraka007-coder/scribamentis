@@ -1,10 +1,13 @@
 # Scribamentis
 
+![Scribamentis logo](assets/scribamentis-logo.png)
+
+
 **Dáváme historickému rukopisu druhý život.**
 
 Rozpoznávání historických rukopisů pro genealogii a archivní výzkum.
 
-[English](README.md) · [Návod](docs/QUICKSTART.cs.md) · [Model a výsledky](docs/MODEL_CARD.md) · [Dostupnost modelů](MODEL_DISTRIBUTION.cs.md) · [Plán vývoje](docs/ROADMAP_PUBLIC.md)
+[English](README.md) · [Návod](docs/QUICKSTART.cs.md) · [Trénování](docs/TRAINING.cs.md) · [Model a výsledky](docs/MODEL_CARD.md) · [Dostupnost modelů](MODEL_DISTRIBUTION.cs.md) · [Plán vývoje](docs/ROADMAP_PUBLIC.md)
 
 > **v1.1 — experimentální výzkumný software.** Pomocník při čtení, nikoliv autorita potvrzující správnost historických záznamů.
 
@@ -12,7 +15,7 @@ Rozpoznávání historických rukopisů pro genealogii a archivní výzkum.
 
 Jediné špatně přečtené písmeno může v matrice změnit identitu hledané osoby. Automatické rozpoznávání rukopisu (HTR) může při bádání pomoci, ale strojový přepis sám o sobě není důkaz.
 
-Scribamentis je lokálně provozovaný nástroj pro zkoumání historických rukopisů, především českých, německých a latinských dokumentů ze střední Evropy. Spojuje přípravu obrazových podkladů, existující neuronové modely a evidenci badatelské práce. Veřejný zdrojový export se zaměřuje na inferenci; neobsahuje trénovací skripty, soukromá data ani odvozené váhy.
+Scribamentis je lokálně provozovaný nástroj pro zkoumání historických rukopisů, především českých, německých a latinských dokumentů ze střední Evropy. Spojuje přípravu obrazových podkladů, existující neuronové modely a evidenci badatelské práce. Veřejný zdrojový export obsahuje experimentální CPU nástroj pro dotrénování TrOCR; soukromá trénovací data ani odvozené váhy neobsahuje.
 
 Cílem není nahradit badatele, ale nabídnout mu další způsob, jak přečíst obtížný zápis.
 
@@ -21,7 +24,7 @@ Cílem není nahradit badatele, ale nabídnout mu další způsob, jak přečís
 - Lokální rozpoznávání rukopisu na výřezech řádků a slov.
 - Ořez, úpravy obrazu a segmentaci bez přepisování originálu.
 - Oddělenou evidenci strojových přepisů, hypotéz a ověřených čtení.
-- Dokumentuje dřívější interní experimenty s dotrénováním; tento veřejný zdrojový export se zaměřuje na inferenci a neobsahuje soukromá trénovací data ani odvozené váhy.
+- Obsahuje experimentální nástroj pro dotrénování TrOCR; soukromá trénovací data ani odvozené váhy nejsou součástí vydání.
 - Příkazovou řádku (CLI) a volitelnou integraci s Codexem prostřednictvím MCP.
 - Lokální rozpoznávání bez placeného externího API. Volitelný AI asistent může data zpracovávat samostatně podle podmínek své služby.
 
@@ -51,6 +54,6 @@ Další etapy zahrnují větší trénovací datasety, nezávislé ověřování
 
 Scribamentis staví na existujících technologiích [TrOCR/Transformers](https://huggingface.co/docs/transformers/model_doc/trocr), [PyTorch](https://pytorch.org/), [Kraken](https://github.com/mittagessen/kraken) a [modelu kurentu Univerzity v Bernu](https://huggingface.co/dh-unibe/trocr-kurrent-XVI-XVII).
 
-Licence zdrojového kódu, modelových vah a trénovacích dat se posuzují samostatně. Licence vlastního kódu čeká na schválení autora; viz `LICENSE_PROPOSAL.md` a `THIRD_PARTY_NOTICES.md`. Soukromé genealogické obrazy, přepisy a odvozené váhy jsou vyloučeny.
+Zdrojový kód projektu je licencován pod MIT; viz `LICENSE`. Modelové váhy, trénovací data a logo mají samostatné podmínky; viz `THIRD_PARTY_NOTICES.md` a `SBOM.cdx.json`. Soukromé genealogické obrazy, přepisy a odvozené váhy jsou vyloučeny.
 
 Technické připomínky a hlášení chyb jsou vítány. Do veřejných hlášení nevkládej soukromé dokumenty ani osobní údaje.
