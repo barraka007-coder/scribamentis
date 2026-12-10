@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribamentis | Přepis historických rukopisů pro genealogii</title>
+<meta name="description" content="Scribamentis je open-source nástroj pro lokální rozpoznávání historického rukopisu v českých, německých a latinských matričních záznamech.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scribamentis | Přepis historických rukopisů">
+<meta property="og:description" content="Lokální rozpoznávání historického rukopisu pro genealogii a archivní výzkum.">
+<style>
+:root{color-scheme:dark;--ink:#f2e7d3;--muted:#c5b6a1;--gold:#e5b975;--line:#574837;--bg:#191511}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}.wrap{width:min(1120px,90%);margin:auto}header{border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem 0}.brand{font:1.55rem Georgia,serif;text-decoration:none}.nav nav{display:flex;gap:1.2rem;flex-wrap:wrap}.nav nav a{font-size:.92rem;color:var(--muted)}.hero{background:radial-gradient(ellipse at 86% 30%,#3c2b1d,transparent 58%);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:clamp(3rem,9vw,7.5rem) 0}.eyebrow{color:var(--gold);font-size:.88rem;letter-spacing:.13em;text-transform:uppercase}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.12}h1{font-size:clamp(2.85rem,7vw,5.6rem);letter-spacing:-.05em;margin:.2em 0}h2{font-size:clamp(2rem,4vw,3.3rem);margin:0 0 1.4rem}h3{font-size:1.55rem;margin:0 0 .45rem}p{margin:.5rem 0 1rem;color:var(--muted)}.lead{font-size:1.13rem;max-width:49ch}.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}.button{display:inline-block;padding:.65rem 1rem;border:1px solid var(--line);text-decoration:none;font-weight:650}.primary{background:var(--gold);color:#24180f;border-color:var(--gold)}.button:hover{outline:1px solid var(--gold)}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #8a6743;box-shadow:0 22px 65px #0e0a07; border-radius:3px}section{padding:clamp(2.5rem,6vw,5rem) 0;border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}.steps article{border-top:1px solid var(--gold);padding-top:1rem}.details{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.details a,footer a{color:var(--gold)}footer{padding:1.8rem 0}.foot{display:flex;gap:1.4rem;flex-wrap:wrap}@media(max-width:720px){.hero-grid,.steps,.details{grid-template-columns:1fr}.hero-grid{gap:2rem}figure{max-width:520px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap nav"><a class="brand" href="#top">Scribamentis</a><nav aria-label="Hlavní navigace"><a href="#postup">Jak funguje</a><a href="#zaciname">Začínáme</a><a lang="en" href="https://github.com/barraka007-coder/scribamentis#readme">English</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">Genealogie a archivní výzkum</p><h1>Historické rukopisy.<br>Čitelnější matriky.</h1><p class="lead">Scribamentis pomáhá číst staré české, německé a latinské zápisy. Připraví snímek, rozpozná rukopis pomocí lokálních modelů a nechá ti prostor ověřit sporná místa v originálu.</p><div class="actions"><a class="button primary" href="https://github.com/barraka007-coder/scribamentis/blob/main/docs/QUICKSTART.md">Průvodce instalací</a><a class="button" href="https://github.com/barraka007-coder/scribamentis">Zdrojový kód na GitHubu</a></div></div>
+<figure><img src="https://raw.githubusercontent.com/barraka007-coder/scribamentis/main/assets/scribamentis-logo.png" alt="Logo Scribamentis na pergamenu" fetchpriority="high"></figure>
+</div></div>
+<section id="postup"><div class="wrap"><h2>Od snímku k ověřenému přepisu</h2><div class="steps">
+<article><h3>Připravíš snímek</h3><p>Vybereš výřez zápisu, upravíš obraz a rozdělíš ho na řádky. Původní snímek zůstane k dispozici pro porovnání.</p></article>
+<article><h3>Model přečte řádky</h3><p>Rozpoznávání historického rukopisu (HTR) běží lokálně. Pro kurent můžeš začít doporučeným modelem E_own.</p></article>
+<article><h3>Ověříš zápis v originálu</h3><p>Výstup modelu, návrh podle kontextu a ověřený přepis se vedou zvlášť. U nejasných jmen a dat máš po ruce původní čtení.</p></article>
+</div></div></section>
+<section id="zaciname"><div class="wrap"><h2>Vyzkoušej Scribamentis</h2><div class="details">
+<article><h3>Instalace a modely</h3><p>Veřejná verze cílí na Windows a 64bitový Python 3.12. Rozpoznávání běží i na CPU. Modely si stáhneš zvlášť.</p><a href="https://github.com/barraka007-coder/scribamentis/blob/main/MODEL_DISTRIBUTION.md">Přehled modelů a stažení</a></article>
+<article><h3>Příkazová řádka a Codex</h3><p>Nástroj můžeš používat z příkazové řádky nebo ho připojit k Codexu přes MCP. Projekt je experimentální a jeho zdrojový kód je pod licencí MIT.</p><a href="https://github.com/barraka007-coder/scribamentis/blob/main/README.cs.md">Česká dokumentace</a></article>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>Scribamentis</span><a href="https://github.com/barraka007-coder/scribamentis/releases">Vydání</a><a href="https://github.com/barraka007-coder/scribamentis/issues">Chyby a náměty</a></div></footer>
+</body>
+</html>
